@@ -1,0 +1,9 @@
+{
+  // .venv 안의 파이썬 인터프리터를 자동으로 잡아주기 위한 설정
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true
+  }
+}

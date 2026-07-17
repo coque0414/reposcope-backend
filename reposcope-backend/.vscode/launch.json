@@ -1,0 +1,24 @@
+{
+  // F5를 누르면 uvicorn으로 FastAPI 서버가 디버그 모드로 실행됩니다.
+  // 코드에 브레이크포인트를 찍어두면 요청이 들어올 때 해당 지점에서 멈춥니다.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "RepoScope: FastAPI (uvicorn) 디버그 실행",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "app.main:app",
+        "--reload",
+        "--port",
+        "8000"
+      ],
+      "jinja": true,
+      "justMyCode": true,
+      "envFile": "${workspaceFolder}/.env",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
